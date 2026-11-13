@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "slug": "climate-resilient-communities",
+    "title": "Climate Resilient Communities",
+    "summary": "Building adaptive capacity of coastal communities to climate change impacts.",
+    "description": "This project focuses on enhancing climate resilience in vulnerable coastal areas through mangrove restoration, climate-smart agriculture, early warning systems, and community-based disaster preparedness.",
+    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&h=400&fit=crop",
+    "location": "Cox's Bazar",
+    "status": "Ongoing",
+    "program": "Climate & Environment",
+    "district": "Cox's Bazar"
+  },
+  {
+    "id": "2",
+    "slug": "safe-water-for-rural-families",
+    "title": "Safe Water for Rural Families",
+    "summary": "Providing access to clean and safe drinking water in remote villages.",
+    "description": "Through installation of deep tube wells, rainwater harvesting systems, and water quality testing, this project ensures access to safe drinking water for over 5,000 families in water-scarce regions.",
+    "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&h=400&fit=crop",
+    "location": "Rajshahi",
+    "status": "Ongoing",
+    "program": "Healthcare",
+    "district": "Rajshahi"
+  },
+  {
+    "id": "3",
+    "slug": "womens-entrepreneurship",
+    "title": "Women's Entrepreneurship",
+    "summary": "Empowering women to start and grow their own businesses.",
+    "description": "This project provides business training, microloans, mentorship, and market access to women entrepreneurs, helping them establish sustainable businesses and achieve financial independence.",
+    "image": "https://images.unsplash.com/photo-1573164713988-8665fc963095?w=800&h=400&fit=crop",
+    "location": "Sylhet",
+    "status": "Ongoing",
+    "program": "Women Empowerment",
+    "district": "Sylhet"
+  },
+  {
+    "id": "4",
+    "slug": "youth-skills-development",
+    "title": "Youth Skills Development",
+    "summary": "Equipping young people with marketable skills for employment.",
+    "description": "Our youth program offers vocational training in IT, tailoring, electrical work, and hospitality, along with job placement support and entrepreneurship guidance for young adults.",
+    "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&h=400&fit=crop",
+    "location": "Dhaka",
+    "status": "Completed",
+    "program": "Livelihood",
+    "district": "Dhaka"
+  },
+  {
+    "id": "5",
+    "slug": "community-health-outreach",
+    "title": "Community Health Outreach",
+    "summary": "Bringing essential healthcare services to remote communities.",
+    "description": "Mobile health clinics provide free medical consultations, medications, maternal care, and health education to underserved populations in hard-to-reach areas across multiple districts.",
+    "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=800&h=400&fit=crop",
+    "location": "Mymensingh",
+    "status": "Ongoing",
+    "program": "Healthcare",
+    "district": "Mymensingh"
+  },
+  {
+    "id": "6",
+    "slug": "education-for-all",
+    "title": "Education for All",
+    "summary": "Ensuring quality education for underprivileged children.",
+    "description": "This comprehensive education project provides scholarships, learning materials, school meals, and infrastructure improvements to ensure every child has access to quality education.",
+    "image": "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&h=400&fit=crop",
+    "location": "Khulna",
+    "status": "Completed",
+    "program": "Education",
+    "district": "Khulna"
+  }
+]

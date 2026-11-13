@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "slug": "program-officer",
+    "title": "Program Officer",
+    "location": "Dhaka",
+    "type": "Full-time",
+    "description": "We are seeking a dedicated Program Officer to plan, implement, and monitor our development programs across various sectors.",
+    "requirements": [
+      "Bachelor's degree in Social Work, Development Studies, or related field",
+      "2-3 years of experience in NGO/development sector",
+      "Strong project management and reporting skills",
+      "Excellent communication skills in English and Bengali"
+    ]
+  },
+  {
+    "id": "2",
+    "slug": "monitoring-evaluation-specialist",
+    "title": "Monitoring & Evaluation Specialist",
+    "location": "Dhaka",
+    "type": "Full-time",
+    "description": "Responsible for developing M&E frameworks, data collection, analysis, and reporting to measure program impact.",
+    "requirements": [
+      "Master's degree in Statistics, Development Studies, or related field",
+      "3-4 years of M&E experience in development sector",
+      "Proficiency in data analysis tools",
+      "Strong analytical and report writing skills"
+    ]
+  },
+  {
+    "id": "3",
+    "slug": "finance-officer",
+    "title": "Finance Officer",
+    "location": "Dhaka",
+    "type": "Full-time",
+    "description": "Manage financial operations, budgeting, and ensure compliance with organizational and donor requirements.",
+    "requirements": [
+      "Bachelor's/Master's degree in Accounting/Finance",
+      "2-3 years of experience in financial management",
+      "Knowledge of NGO accounting principles",
+      "Proficiency in accounting software"
+    ]
+  },
+  {
+    "id": "4",
+    "slug": "communications-associate",
+    "title": "Communications Associate",
+    "location": "Dhaka",
+    "type": "Full-time",
+    "description": "Handle content creation, social media, and communication strategies to promote our work and impact.",
+    "requirements": [
+      "Bachelor's degree in Mass Communication, Journalism, or related field",
+      "1-2 years of communications experience",
+      "Strong writing and photography skills",
+      "Social media management experience"
+    ]
+  }
+]

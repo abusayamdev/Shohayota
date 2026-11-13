@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "title": "Community Health Camp",
+    "date": "2026-11-05",
+    "location": "Rangpur"
+  },
+  {
+    "id": "2",
+    "title": "Tree Plantation Drive",
+    "date": "2026-11-12",
+    "location": "Jessore"
+  },
+  {
+    "id": "3",
+    "title": "Women's Skill Training Workshop",
+    "date": "2026-11-18",
+    "location": "Barisal"
+  }
+]

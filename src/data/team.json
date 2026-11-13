@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "Dr. Rahim Ahmed",
+    "role": "Executive Director",
+    "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop&crop=face",
+    "bio": "Dr. Ahmed has over 20 years of experience in development work and social justice."
+  },
+  {
+    "id": "2",
+    "name": "Fatima Khan",
+    "role": "Program Director",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&crop=face",
+    "bio": "Fatima leads our program implementation with expertise in women's empowerment and education."
+  },
+  {
+    "id": "3",
+    "name": "Mohammad Hasan",
+    "role": "Finance Director",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face",
+    "bio": "Mohammad ensures financial transparency and accountability across all our operations."
+  },
+  {
+    "id": "4",
+    "name": "Ayesha Begum",
+    "role": "Community Outreach Director",
+    "image": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&h=400&fit=crop&crop=face",
+    "bio": "Ayesha builds strong relationships with communities and leads our grassroots initiatives."
+  }
+]

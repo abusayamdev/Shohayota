@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "slug": "community-clean-water-initiative-launched",
+    "title": "Community Clean Water Initiative Launched",
+    "excerpt": "Shohayota launches new initiative to provide clean drinking water to 10,000 families across rural Bangladesh.",
+    "content": "Today, Shohayota officially launched the Community Clean Water Initiative, a comprehensive program aimed at providing access to safe and clean drinking water to over 10,000 families in water-scarce regions of Bangladesh. The initiative will install deep tube wells, water purification systems, and establish community water management committees to ensure long-term sustainability.",
+    "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=800&h=400&fit=crop",
+    "date": "2026-10-15",
+    "category": "News"
+  },
+  {
+    "id": "2",
+    "slug": "international-womens-day-celebration",
+    "title": "International Women's Day Celebration",
+    "excerpt": "Communities across Bangladesh come together to celebrate women's achievements and advocate for gender equality.",
+    "content": "On International Women's Day, Shohayota organized celebrations across multiple districts, honoring the achievements of women entrepreneurs, community leaders, and change-makers. The events featured panel discussions, cultural programs, and recognition awards for outstanding contributions to community development.",
+    "image": "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=800&h=400&fit=crop",
+    "date": "2026-03-08",
+    "category": "Events"
+  },
+  {
+    "id": "3",
+    "slug": "youth-training-program-creates-opportunities",
+    "title": "Youth Training Program Creates Opportunities",
+    "excerpt": "Over 300 young people graduate from vocational training program with job placement support.",
+    "content": "A recent graduation ceremony celebrated 300 young graduates from Shohayota's Youth Skills Development Program. The graduates received training in various trades including IT, tailoring, electrical work, and hospitality. Through partnerships with local businesses, 70% of graduates have already secured employment opportunities.",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=400&fit=crop",
+    "date": "2026-09-20",
+    "category": "Stories"
+  },
+  {
+    "id": "4",
+    "slug": "annual-report-published",
+    "title": "Annual Report Published",
+    "excerpt": "Shohayota's Annual Report highlights impact reached over 10,000 people across 28 districts.",
+    "content": "The latest Annual Report showcases Shohayota's achievements over the past year, highlighting how the organization has reached over 10,000 people across 28 districts through various programs. The report details financial transparency, program impacts, and future goals for continued community development.",
+    "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&h=400&fit=crop",
+    "date": "2026-08-30",
+    "category": "Notices"
+  }
+]

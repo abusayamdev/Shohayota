@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "slug": "women-empowerment",
+    "title": "Women Empowerment",
+    "shortDescription": "Supporting women through skill training, entrepreneurship, and leadership development.",
+    "description": "Our Women Empowerment program focuses on building confidence, economic independence, and social leadership among women in rural and marginalized communities across Bangladesh. Through vocational training, micro-enterprise support, and advocacy, we help women access opportunities and break cycles of poverty.",
+    "icon": "Users",
+    "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "2",
+    "slug": "education",
+    "title": "Education",
+    "shortDescription": "Ensuring access to quality education for children from disadvantaged backgrounds.",
+    "description": "We believe education is the key to breaking the cycle of poverty. Our education initiatives provide scholarships, learning materials, school infrastructure support, and teacher training to ensure every child has access to quality education regardless of their background.",
+    "icon": "BookOpen",
+    "image": "https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "3",
+    "slug": "healthcare",
+    "title": "Healthcare",
+    "shortDescription": "Improving access to essential healthcare services in underserved communities.",
+    "description": "Our healthcare program brings medical services to remote communities through mobile clinics, health camps, maternal care, and awareness programs on disease prevention, nutrition, and hygiene practices.",
+    "icon": "Heart",
+    "image": "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "4",
+    "slug": "climate-environment",
+    "title": "Climate & Environment",
+    "shortDescription": "Promoting climate resilience and environmental conservation across communities.",
+    "description": "Addressing the impacts of climate change, we implement tree plantation drives, climate-smart agriculture, disaster preparedness training, and water conservation initiatives to build resilient communities.",
+    "icon": "Leaf",
+    "image": "https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "5",
+    "slug": "livelihood",
+    "title": "Livelihood",
+    "shortDescription": "Creating sustainable income opportunities for families in poverty.",
+    "description": "We support sustainable livelihoods through skills training, microfinance, agricultural support, and market linkage initiatives that help families achieve economic stability and food security.",
+    "icon": "Briefcase",
+    "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "6",
+    "slug": "child-protection",
+    "title": "Child Protection",
+    "shortDescription": "Safeguarding children from exploitation, abuse, and neglect.",
+    "description": "Our child protection program ensures safe environments for children through awareness campaigns, counseling services, legal support, and advocacy for child rights across communities.",
+    "icon": "Shield",
+    "image": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "7",
+    "slug": "human-rights",
+    "title": "Human Rights",
+    "shortDescription": "Advocating for equality, justice, and dignity for all.",
+    "description": "We work to promote and protect human rights through legal aid, awareness programs, community dialogues, and advocacy efforts to ensure equal access to justice and basic rights.",
+    "icon": "Scale",
+    "image": "https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "8",
+    "slug": "disaster-response",
+    "title": "Disaster Response",
+    "shortDescription": "Providing emergency relief and rehabilitation during crises.",
+    "description": "In times of natural disasters and emergencies, we provide immediate relief including food, shelter, clean water, medical care, and long-term rehabilitation support to affected communities.",
+    "icon": "AlertTriangle",
+    "image": "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=800&h=400&fit=crop"
+  }
+]

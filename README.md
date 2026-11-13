@@ -1,36 +1,81 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Shohayota — Community Impact Website
 
-## Getting Started
+Shohayota is a responsive nonprofit/NGO website built with Next.js for a Bangladesh-based community organization. The project presents a polished public-facing experience for showcasing programs, impact stories, events, and ways to get involved.
 
-First, run the development server:
+This repository is designed as a frontend demo and portfolio-style implementation. The content is illustrative and the forms are intentionally frontend-only; they validate input in the browser but do not submit data to real services.
+
+## Features
+
+- Responsive homepage with hero section, impact stats, focus areas, and featured work
+- Dedicated pages for About, Programs, Projects, News, Events, Careers, Volunteer, Donate, and Contact
+- Search, filtering, and detail views for programs and projects
+- Reusable components for cards, forms, UI sections, navigation, and breadcrumbs
+- Accessibility-minded layout patterns, custom loading/error states, and fallback image handling
+- Metadata and page structure for better SEO and sharing previews
+
+## Tech Stack
+
+- Next.js 16 (App Router)
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- Lucide React icons
+- Static JSON-driven content under `src/data`
+
+## Prerequisites
+
+- Node.js 20.9 or newer
+- npm
+
+## Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Then open:
+
+- http://localhost:3000
+
+## Available Scripts
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build
+npm run start
+npm run lint
+npm run typecheck
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```text
+src/
+  app/          Route pages, metadata, layouts, loading/error states
+  components/  Shared UI, cards, forms, navigation
+  data/         Demo content and profile data
+  lib/          Utility helpers
+  types/        Shared TypeScript types
+public/        Static assets
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Notes for Production Use
 
-## Learn More
+This project is a front-end concept and should not be treated as a fully live service yet. Before deployment as a real organization website, make sure to:
 
-To learn more about Next.js, take a look at the following resources:
+1. Replace sample organization details, statistics, partner names, and contact info with verified data.
+2. Connect forms to trusted backend services with validation and abuse protection.
+3. Implement real donation processing and verify secure server-side payment flows.
+4. Replace placeholder media with licensed assets and configure production hosting.
+5. Add privacy policies, consent handling, analytics, and monitoring for a live environment.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This app can be deployed on any Node.js-compatible platform or a Next.js hosting provider. Run the validation commands before publishing:
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run lint
+npm run typecheck
+npm run build
+```

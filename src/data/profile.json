@@ -1,0 +1,27 @@
+{
+  "name": "Shohayota",
+  "nameBn": "সহায়তা",
+  "tagline": "Hope • Dignity • Empowerment",
+  "description": "A responsive nonprofit website portfolio demo highlighting community programs, projects, news, and ways to get involved.",
+  "mission": "Together for a just, inclusive and sustainable society. We work alongside communities to build opportunity and lasting change across Bangladesh.",
+  "vision": "A society where every person lives with dignity, equal opportunity, and hope for a brighter future.",
+  "contact": {
+    "address": "Dhaka, Bangladesh",
+    "phone": "+880 1234 567 890",
+    "email": "info@shohayota.org"
+  },
+  "socials": {
+    "facebook": "https://facebook.com/shohayota",
+    "twitter": "https://twitter.com/shohayota",
+    "instagram": "https://instagram.com/shohayota",
+    "youtube": "https://youtube.com/@shohayota",
+    "linkedin": "https://linkedin.com/company/shohayota"
+  },
+  "partners": ["UNICEF", "CARE", "BRAC", "bKash"],
+  "stats": [
+    { "value": "10,000+", "label": "People Reached" },
+    { "value": "45", "label": "Active Projects" },
+    { "value": "28", "label": "Districts" },
+    { "value": "500+", "label": "Volunteers" }
+  ]
+}
