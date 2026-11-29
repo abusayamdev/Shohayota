@@ -4,10 +4,7 @@
 import { useEffect } from "react";
 import "./globals.css";
 
-interface GlobalErrorProps {
-  error: Error & { digest?: string };
-  retry: () => void;
-}
+import { GlobalErrorProps } from "@/types";
 
 export default function GlobalError({ error, retry }: GlobalErrorProps) {
   useEffect(() => {

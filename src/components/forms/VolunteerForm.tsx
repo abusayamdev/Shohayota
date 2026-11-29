@@ -3,6 +3,7 @@
 
 import { useState } from "react";
 import { InputField, TextareaField } from "@/components/ui/InputField";
+import { SelectField } from "@/components/ui/SelectField";
 import { Button } from "@/components/ui/Button";
 import { isValidEmail, isValidPhoneNumber } from "@/lib/utils";
 
@@ -104,30 +105,21 @@ export default function VolunteerForm() {
               error={errors.phone}
               required
             />
-            <div>
-              <label htmlFor="volunteer-interest" className="mb-1 block text-sm font-medium text-gray-700">
-                Area of Interest
-              </label>
-              <select
-                id="volunteer-interest"
-                value={formData.areaOfInterest}
-                aria-invalid={errors.areaOfInterest ? true : undefined}
-                aria-describedby={errors.areaOfInterest ? "volunteer-interest-error" : undefined}
-                onChange={(event) => {
-                  setFormData({ ...formData, areaOfInterest: event.target.value });
-                  setErrors({ ...errors, areaOfInterest: "" });
-                }}
-                className={`w-full px-3 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-[#006B4F] ${
-                  errors.areaOfInterest ? "border-red-500" : "border-gray-300"
-                }`}
-              >
-                <option value="">Select an area</option>
-                {interestAreas.map((area) => (
-                  <option key={area} value={area}>{area}</option>
-                ))}
-              </select>
-              {errors.areaOfInterest && <p id="volunteer-interest-error" role="alert" className="mt-1 text-sm text-red-600">{errors.areaOfInterest}</p>}
-            </div>
+            <SelectField
+              id="volunteer-interest"
+              label="Area of Interest"
+              value={formData.areaOfInterest}
+              error={errors.areaOfInterest}
+              onChange={(event) => {
+                setFormData({ ...formData, areaOfInterest: event.target.value });
+                setErrors({ ...errors, areaOfInterest: "" });
+              }}
+            >
+              <option value="">Select an area</option>
+              {interestAreas.map((area) => (
+                <option key={area} value={area}>{area}</option>
+              ))}
+            </SelectField>
           </div>
           <TextareaField
             label="Why do you want to volunteer?"

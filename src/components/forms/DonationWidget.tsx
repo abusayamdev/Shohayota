@@ -4,6 +4,7 @@
 import { useState } from "react";
 import { AlertCircle, Heart } from "lucide-react";
 import { Button } from "@/components/ui/Button";
+import DemoNotice from "@/components/ui/DemoNotice";
 
 const presetAmounts = [500, 1000, 2500, 5000];
 const paymentMethods = ["bKash", "Nagad", "Rocket", "Bank Transfer", "Card"];
@@ -36,14 +37,14 @@ export default function DonationWidget() {
         <h2 className="text-2xl font-bold text-gray-900">Make a Donation</h2>
       </div>
 
-      <div className="bg-amber-50 border border-amber-200 rounded-md p-3 text-sm text-amber-800 mb-6 flex items-start gap-2">
+      <DemoNotice className="mb-6">
         <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" />
         <span>
           <strong>Demo only:</strong> This is a frontend demonstration. No payment is
           processed and no payment details are collected. A real payment gateway will be
           integrated later.
         </span>
-      </div>
+      </DemoNotice>
 
       <form onSubmit={handleSubmit} noValidate>
         {/* Donation type */}

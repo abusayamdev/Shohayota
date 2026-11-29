@@ -8,9 +8,7 @@ import programsData from "@/data/programs.json";
 import projectsData from "@/data/projects.json";
 import ImageWithFallback from "@/components/ui/ImageWithFallback";
 
-interface ProgramDetailPageProps {
-  params: Promise<{ slug: string }>;
-}
+import { ProgramDetailPageProps } from "@/types";
 
 export function generateStaticParams() {
   return programsData.map((program) => ({ slug: program.slug }));

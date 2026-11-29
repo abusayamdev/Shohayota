@@ -5,10 +5,7 @@ import { useEffect } from "react";
 import Link from "next/link";
 import { AlertTriangle, RotateCcw } from "lucide-react";
 
-interface RouteErrorProps {
-  error: Error & { digest?: string };
-  retry: () => void;
-}
+import { RouteErrorProps } from "@/types";
 
 export default function RouteError({ error, retry }: RouteErrorProps) {
   useEffect(() => {

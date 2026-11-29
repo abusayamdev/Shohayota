@@ -1,16 +1,13 @@
 // This file: Compact card component used to preview a program or initiative.
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { Program } from "@/types";
+import { ProgramCardProps } from "@/types";
 import ImageWithFallback from "@/components/ui/ImageWithFallback";
-
-interface ProgramCardProps {
-  program: Program;
-}
+import Card from "@/components/ui/Card";
 
 export default function ProgramCard({ program }: ProgramCardProps) {
   return (
-    <article className="group overflow-hidden rounded-xl border border-gray-100 bg-white shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md">
+    <Card as="article" className="group transition-all hover:-translate-y-0.5 hover:shadow-md">
       <div className="relative h-48">
         <ImageWithFallback
           src={program.image}
@@ -30,6 +27,6 @@ export default function ProgramCard({ program }: ProgramCardProps) {
           <ArrowRight className="w-4 h-4 ml-1" />
         </Link>
       </div>
-    </article>
+    </Card>
   );
 }

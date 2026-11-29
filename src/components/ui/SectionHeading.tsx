@@ -1,9 +1,5 @@
 // This file: Reusable heading component for consistent page section titles.
-interface SectionHeadingProps {
-  title: string;
-  subtitle?: string;
-  centered?: boolean;
-}
+import { SectionHeadingProps } from "@/types";
 
 export default function SectionHeading({ title, subtitle, centered = true }: SectionHeadingProps) {
   return (

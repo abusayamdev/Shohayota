@@ -6,10 +6,9 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import projectsData from "@/data/projects.json";
 import ImageWithFallback from "@/components/ui/ImageWithFallback";
+import StatusBadge from "@/components/ui/StatusBadge";
 
-interface ProjectDetailPageProps {
-  params: Promise<{ slug: string }>;
-}
+import { ProjectDetailPageProps } from "@/types";
 
 export function generateStaticParams() {
   return projectsData.map((project) => ({ slug: project.slug }));
@@ -83,13 +82,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
               </div>
               <div>
                 <p className="text-xs uppercase tracking-wide text-gray-500">Status</p>
-                <span className={`inline-block mt-1 px-2 py-1 rounded-full text-xs font-medium ${
-                  project.status === "Ongoing"
-                    ? "bg-green-100 text-green-800"
-                    : "bg-gray-200 text-gray-800"
-                }`}>
-                  {project.status}
-                </span>
+                <StatusBadge status={project.status as "Ongoing" | "Completed"} className={`mt-1 inline-block ${project.status === "Completed" ? "bg-gray-200" : ""}`} />
               </div>
               <div>
                 <p className="text-xs uppercase tracking-wide text-gray-500">Program</p>

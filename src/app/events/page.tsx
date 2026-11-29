@@ -9,6 +9,8 @@ import newsData from "@/data/news.json";
 import { formatDate } from "@/lib/utils";
 import { NewsArticle } from "@/types";
 import ImageWithFallback from "@/components/ui/ImageWithFallback";
+import EmptyState from "@/components/ui/EmptyState";
+import Container from "@/components/ui/Container";
 
 // Pull in the published news items and keep only the records tagged as events.
 // This lets the page reuse the same content model for event highlights without duplicating data.
@@ -30,7 +32,7 @@ export default function EventsPage() {
         image="https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=1600&h=400&fit=crop"
       />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <Container className="py-8">
         {/* Breadcrumb makes it easy to understand where the user is inside the site. */}
         <Breadcrumbs items={[{ label: "Events" }]} />
 
@@ -41,9 +43,7 @@ export default function EventsPage() {
 
         {/* If there are no future events, show a friendly empty state instead of a blank area. */}
         {eventsData.length === 0 ? (
-          <div className="text-center py-12 bg-gray-50 rounded-lg mb-12">
-            <p className="text-gray-600">No upcoming events at the moment.</p>
-          </div>
+          <EmptyState description="No upcoming events at the moment." className="mb-12 py-12" />
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
             {/* Each event card displays summary information in a compact format. */}
@@ -90,9 +90,7 @@ export default function EventsPage() {
 
         {/* This section reuses the regular news content model so event stories look consistent with the rest of the site. */}
         {eventNews.length === 0 ? (
-          <div className="text-center py-12 bg-gray-50 rounded-lg">
-            <p className="text-gray-600">No event highlights available yet.</p>
-          </div>
+          <EmptyState description="No event highlights available yet." className="py-12" />
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {eventNews.map((article) => (
@@ -141,7 +139,7 @@ export default function EventsPage() {
             View all News & Events →
           </Link>
         </div>
-      </div>
+      </Container>
     </div>
   );
 }

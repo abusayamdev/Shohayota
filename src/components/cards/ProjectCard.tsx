@@ -1,16 +1,14 @@
 // This file: Compact card component used to preview a project or campaign.
 import Link from "next/link";
 import { MapPin } from "lucide-react";
-import { Project } from "@/types";
+import { ProjectCardProps } from "@/types";
 import ImageWithFallback from "@/components/ui/ImageWithFallback";
-
-interface ProjectCardProps {
-  project: Project;
-}
+import Card from "@/components/ui/Card";
+import StatusBadge from "@/components/ui/StatusBadge";
 
 export default function ProjectCard({ project }: ProjectCardProps) {
   return (
-    <article className="group overflow-hidden rounded-xl border border-gray-100 bg-white shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md">
+    <Card as="article" className="group transition-all hover:-translate-y-0.5 hover:shadow-md">
       <div className="relative h-44">
         <ImageWithFallback
           src={project.image}
@@ -27,13 +25,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         </div>
         <div className="flex items-center justify-between mb-3">
           <span className="text-sm text-[#006B4F] font-medium">{project.program}</span>
-          <span className={`px-2 py-1 rounded-full text-xs font-medium ${
-            project.status === "Ongoing" 
-              ? "bg-green-100 text-green-800" 
-              : "bg-gray-100 text-gray-800"
-          }`}>
-            {project.status}
-          </span>
+          <StatusBadge status={project.status} />
         </div>
         <p className="mb-3 line-clamp-2 text-sm leading-5 text-gray-600">{project.summary}</p>
         <Link
@@ -43,6 +35,6 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           Read More →
         </Link>
       </div>
-    </article>
+    </Card>
   );
 }

@@ -4,13 +4,10 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Calendar, ArrowRight } from "lucide-react";
-import { NewsArticle, NewsCategory } from "@/types";
+import { NewsCategory, NewsTabsProps } from "@/types";
 import { formatDate } from "@/lib/utils";
 import ImageWithFallback from "@/components/ui/ImageWithFallback";
-
-interface NewsTabsProps {
-  articles: NewsArticle[];
-}
+import EmptyState from "@/components/ui/EmptyState";
 
 const tabs = ["All", "News", "Events", "Stories", "Notices"] as const;
 type Tab = (typeof tabs)[number];
@@ -45,10 +42,7 @@ export default function NewsTabs({ articles }: NewsTabsProps) {
       </div>
 
       {filtered.length === 0 ? (
-        <div className="text-center py-16 border rounded-lg bg-gray-50">
-          <h3 className="text-xl font-semibold text-gray-900 mb-2">Nothing here yet</h3>
-          <p className="text-gray-600">There are no items in this category right now.</p>
-        </div>
+        <EmptyState title="Nothing here yet" description="There are no items in this category right now." />
       ) : (
         <div className="space-y-4">
           {filtered.map((article) => (

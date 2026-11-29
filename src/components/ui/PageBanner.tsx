@@ -1,11 +1,7 @@
 // This file: Banner component for section-level headers and visual introductions.
 import ImageWithFallback from "@/components/ui/ImageWithFallback";
 
-interface PageBannerProps {
-  title: string;
-  subtitle?: string;
-  image?: string;
-}
+import { PageBannerProps } from "@/types";
 
 export default function PageBanner({ title, subtitle, image }: PageBannerProps) {
   return (

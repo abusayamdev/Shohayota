@@ -11,9 +11,7 @@ import ImageWithFallback from "@/components/ui/ImageWithFallback";
 
 const articles = newsData as NewsArticle[];
 
-interface NewsDetailPageProps {
-  params: Promise<{ slug: string }>;
-}
+import { NewsDetailPageProps } from "@/types";
 
 export function generateStaticParams() {
   return articles.map((article) => ({ slug: article.slug }));

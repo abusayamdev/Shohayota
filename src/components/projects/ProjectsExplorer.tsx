@@ -4,11 +4,8 @@
 import { useMemo, useState } from "react";
 import { Search, ChevronLeft, ChevronRight } from "lucide-react";
 import ProjectCard from "@/components/cards/ProjectCard";
-import { Project } from "@/types";
-
-interface ProjectsExplorerProps {
-  projects: Project[];
-}
+import EmptyState from "@/components/ui/EmptyState";
+import { ProjectsExplorerProps } from "@/types";
 
 const PAGE_SIZE = 6;
 
@@ -171,10 +168,7 @@ export default function ProjectsExplorer({ projects }: ProjectsExplorerProps) {
 
       {/* Results */}
       {paginated.length === 0 ? (
-        <div className="text-center py-16 border rounded-lg bg-gray-50">
-          <h3 className="text-xl font-semibold text-gray-900 mb-2">No projects found</h3>
-          <p className="text-gray-600">Try adjusting your filters or search keyword.</p>
-        </div>
+        <EmptyState title="No projects found" description="Try adjusting your filters or search keyword." />
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {paginated.map((project) => (

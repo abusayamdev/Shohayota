@@ -2,12 +2,10 @@
 "use client";
 
 import Image from "next/image";
-import { useState, type ComponentProps } from "react";
+import { useState } from "react";
 import { ImageOff } from "lucide-react";
 
-type ImageWithFallbackProps = Omit<ComponentProps<typeof Image>, "src"> & {
-  src: string;
-};
+import { ImageWithFallbackProps } from "@/types";
 
 export default function ImageWithFallback({
   src,

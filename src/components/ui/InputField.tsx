@@ -1,16 +1,8 @@
 // This file: Reusable field component for forms with validation and label support.
-import { InputHTMLAttributes, TextareaHTMLAttributes, forwardRef, useId } from "react";
+import { forwardRef, useId } from "react";
 import { cn } from "@/lib/utils";
 
-interface InputProps extends InputHTMLAttributes<HTMLInputElement> {
-  label?: string;
-  error?: string;
-}
-
-interface TextareaProps extends TextareaHTMLAttributes<HTMLTextAreaElement> {
-  label?: string;
-  error?: string;
-}
+import { InputProps, TextareaProps } from "@/types";
 
 export const InputField = forwardRef<HTMLInputElement, InputProps>(
   ({ className, label, error, id, "aria-describedby": ariaDescribedBy, ...props }, ref) => {

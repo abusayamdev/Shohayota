@@ -7,9 +7,7 @@ import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { Button } from "@/components/ui/Button";
 import careersData from "@/data/careers.json";
 
-interface CareerDetailPageProps {
-  params: Promise<{ slug: string }>;
-}
+import { CareerDetailPageProps } from "@/types";
 
 export function generateStaticParams() {
   return careersData.map((position) => ({ slug: position.slug }));

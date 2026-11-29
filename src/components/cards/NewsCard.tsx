@@ -1,17 +1,14 @@
 // This file: Compact card component used to preview news articles and stories.
 import Link from "next/link";
 import { Calendar } from "lucide-react";
-import { NewsArticle } from "@/types";
+import { NewsCardProps } from "@/types";
 import { formatDate } from "@/lib/utils";
 import ImageWithFallback from "@/components/ui/ImageWithFallback";
-
-interface NewsCardProps {
-  article: NewsArticle;
-}
+import Card from "@/components/ui/Card";
 
 export default function NewsCard({ article }: NewsCardProps) {
   return (
-    <article className="group overflow-hidden rounded-xl border border-gray-100 bg-white shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md">
+    <Card as="article" className="group transition-all hover:-translate-y-0.5 hover:shadow-md">
       <div className="relative h-44">
         <ImageWithFallback
           src={article.image}
@@ -34,6 +31,6 @@ export default function NewsCard({ article }: NewsCardProps) {
           Read More →
         </Link>
       </div>
-    </article>
+    </Card>
   );
 }

@@ -3,7 +3,9 @@
 
 import { useState } from "react";
 import { InputField, TextareaField } from "@/components/ui/InputField";
+import { SelectField } from "@/components/ui/SelectField";
 import { Button } from "@/components/ui/Button";
+import DemoNotice from "@/components/ui/DemoNotice";
 import { ShieldAlert } from "lucide-react";
 import { isValidPhoneNumber } from "@/lib/utils";
 
@@ -86,14 +88,14 @@ export default function HelpRequestForm() {
         </div>
       ) : (
         <form onSubmit={handleSubmit} className="space-y-5" noValidate>
-          <div className="bg-amber-50 border border-amber-200 rounded-md p-3 text-sm text-amber-800 flex items-start gap-2">
+          <DemoNotice>
             <ShieldAlert className="w-5 h-5 shrink-0 mt-0.5" />
             <span>
               This form is for demonstration only. We do not store sensitive reports in
               localStorage, console logs, or public files. For real emergencies, seek
               immediate help from appropriate authorities.
             </span>
-          </div>
+          </DemoNotice>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <InputField
@@ -117,56 +119,38 @@ export default function HelpRequestForm() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div>
-              <label htmlFor="help-issue-type" className="mb-1 block text-sm font-medium text-gray-700">
-                Type of Issue
-              </label>
-              <select
-                id="help-issue-type"
-                value={formData.issueType}
-                required
-                aria-invalid={errors.issueType ? true : undefined}
-                aria-describedby={errors.issueType ? "help-issue-type-error" : undefined}
-                onChange={(event) => {
-                  setFormData({ ...formData, issueType: event.target.value });
-                  setErrors({ ...errors, issueType: "" });
-                }}
-                className={`w-full px-3 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-[#006B4F] ${
-                  errors.issueType ? "border-red-500" : "border-gray-300"
-                }`}
-              >
-                <option value="">Select issue type</option>
-                {issueTypes.map((type) => (
-                  <option key={type} value={type}>{type}</option>
-                ))}
-              </select>
-              {errors.issueType && <p id="help-issue-type-error" role="alert" className="mt-1 text-sm text-red-600">{errors.issueType}</p>}
-            </div>
-            <div>
-              <label htmlFor="help-district" className="mb-1 block text-sm font-medium text-gray-700">
-                District
-              </label>
-              <select
-                id="help-district"
-                value={formData.district}
-                required
-                aria-invalid={errors.district ? true : undefined}
-                aria-describedby={errors.district ? "help-district-error" : undefined}
-                onChange={(event) => {
-                  setFormData({ ...formData, district: event.target.value });
-                  setErrors({ ...errors, district: "" });
-                }}
-                className={`w-full px-3 py-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-[#006B4F] ${
-                  errors.district ? "border-red-500" : "border-gray-300"
-                }`}
-              >
-                <option value="">Select district</option>
-                {districts.map((district) => (
-                  <option key={district} value={district}>{district}</option>
-                ))}
-              </select>
-              {errors.district && <p id="help-district-error" role="alert" className="mt-1 text-sm text-red-600">{errors.district}</p>}
-            </div>
+            <SelectField
+              id="help-issue-type"
+              label="Type of Issue"
+              value={formData.issueType}
+              required
+              error={errors.issueType}
+              onChange={(event) => {
+                setFormData({ ...formData, issueType: event.target.value });
+                setErrors({ ...errors, issueType: "" });
+              }}
+            >
+              <option value="">Select issue type</option>
+              {issueTypes.map((type) => (
+                <option key={type} value={type}>{type}</option>
+              ))}
+            </SelectField>
+            <SelectField
+              id="help-district"
+              label="District"
+              value={formData.district}
+              required
+              error={errors.district}
+              onChange={(event) => {
+                setFormData({ ...formData, district: event.target.value });
+                setErrors({ ...errors, district: "" });
+              }}
+            >
+              <option value="">Select district</option>
+              {districts.map((district) => (
+                <option key={district} value={district}>{district}</option>
+              ))}
+            </SelectField>
           </div>
 
           <TextareaField
