@@ -1,4 +1,5 @@
 // This file: Domain/content type definitions describing the data used throughout the website.
+// Grouping content models here keeps page and component code focused on rendering.
 
 export interface Program {
   id: string;

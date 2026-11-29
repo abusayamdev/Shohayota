@@ -1,4 +1,5 @@
 // This file: Shared prop types for reusable UI components.
+// Keeping prop contracts in one place makes component APIs explicit and reusable.
 import type { ComponentProps } from "react";
 import type { ButtonHTMLAttributes, InputHTMLAttributes, TextareaHTMLAttributes } from "react";
 import Image from "next/image";

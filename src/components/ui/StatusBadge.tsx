@@ -1,4 +1,5 @@
 // This file: Reusable badge for project status values.
+// Centralizes status color rules so a status always looks the same across cards and details.
 import { cn } from "@/lib/utils";
 import { StatusBadgeProps } from "@/types";
 

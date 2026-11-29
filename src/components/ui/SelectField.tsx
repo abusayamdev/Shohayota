@@ -1,4 +1,5 @@
 // This file: Reusable select field with label and validation support.
+// Mirrors InputField so forms keep consistent validation UX without duplicating markup.
 import { forwardRef, useId } from "react";
 import { cn } from "@/lib/utils";
 import { SelectFieldProps } from "@/types";

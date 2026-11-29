@@ -1,4 +1,5 @@
 // This file: Reusable notice for demo-only content and limitations.
+// Standardizing the demo disclaimer keeps messaging consistent and easy to update.
 import { cn } from "@/lib/utils";
 import { DemoNoticeProps } from "@/types";
 
